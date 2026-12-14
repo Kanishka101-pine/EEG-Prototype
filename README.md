@@ -2,7 +2,7 @@
 
 **Status: Under development**
 
-Pineapple EEG is an experimental, three-channel EEG research prototype built around an ESP32. This repository currently contains the hardware design files. Firmware and the bill of materials (BOM) will be added in a later update.
+Pineapple EEG is an experimental, three-channel EEG research prototype built around an ESP32. This repository currently contains the editable hardware design files. Firmware and the bill of materials (BOM) will be added in a later update.
 
 ## Project status
 
@@ -30,13 +30,15 @@ Pineapple-EEG/
 ├── README.md
 ├── LICENSE
 └── Hardware/
-    ├── Schematic_Pineapple-eeg_2026-12-14.pdf
     ├── SCH_Pineapple-eeg_2026-12-14.json
     └── PCB_PCB_Pineapple-eeg_2026-12-14.json
 ```
 
+The PDF schematic export has not yet been added. The JSON files are the editable EasyEDA source exports.
+
 ## Planned additions
 
+- PDF schematic export
 - ESP32 firmware and setup instructions
 - Bill of materials (BOM)
 - PCB fabrication and assembly notes
